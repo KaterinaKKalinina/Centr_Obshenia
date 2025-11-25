@@ -1,0 +1,144 @@
+﻿@page "{activityId:int}"
+@model SeniorCenterWebApp.Pages.Account.ConfirmationModel
+@{
+    ViewData["Title"] = "Подтверждение записи";
+}
+
+<div class="container d-flex flex-column align-items-center justify-content-center min-vh-100 px-3">
+   @*  <h1 class="display-4 fw-bold text-center mb-4">Подтверждение записи на мероприятие</h1> *@
+    <h1 class="display-4 fw-bold text-center mb-4 text-primary">Подтверждение записи на мероприятие</h1>
+
+    @if (Model.Activity != null)
+    {
+        <div class="card shadow-sm rounded-3 p-4 w-100" style="max-width: 600px; background-color: #ffffff;">
+            <div class="card-body text-center">
+                <h4 class="card-title mb-3 text-primary fw-semibold">@Model.Activity.Venue</h4>
+                <p class="mb-2"><strong>Место проведения:</strong> @Model.Activity.Venue</p>
+                <p class="mb-4"><strong>Дата и время:</strong> @Model.Activity.ActivityDay, @Model.Activity.Time</p>
+               @*  <form method="post" class="d-flex justify-content-center mt-3">
+                    <button type="submit" class="btn btn-success btn-lg px-5 py-3 fw-semibold shadow hover-scale" style="border-radius: 50px;">
+                        Подтвердить
+                    </button>
+                </form> *@
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-warning text-center w-100" role="alert" style="max-width: 600px;">
+            Информация о мероприятии не найдена.
+        </div>
+    }
+
+    <div class="mt-5 w-100 d-flex justify-content-center">
+        <a href="/Account/HobbyTest" class="btn btn-primary btn-lg px-4 py-3 fw-semibold shadow hover-scale" style="border-radius: 50px; max-width: 300px; width: 100%;">
+            Далее <i class="bi bi-arrow-right-circle ms-2"></i>
+        </a>
+    </div>
+</div>
+
+<!-- Дополнительные стили для анимации при наведении -->
+<style>
+    .hover-scale:hover {
+        transform: scale(1.05);
+        transition: transform 0.3s ease;
+    }
+</style>
+
+
+
+
+
+
+
+
+
+
+
+@* @page "{activityId:int}"
+@model SeniorCenterWebApp.Pages.Account.ConfirmationModel
+@{
+    ViewData["Title"] = "Подтверждение записи";
+}
+
+<h1 class="display-4 fw-bold text-center">Подтверждение записи на мероприятие</h1>
+
+
+@if (Model.Activity != null)
+{
+    <div class="card shadow-sm rounded-3 p-4 mx-auto" style="max-width: 600px; background-color: #ffffff;">
+        <div class="card-body text-center">
+            <h4 class="card-title mb-3 text-primary fw-semibold">@Model.Activity.Venue</h4>
+            <p class="mb-2"><strong>Место проведения:</strong> @Model.Activity.Venue</p>
+            <p class="mb-4"><strong>Дата и время:</strong> @Model.Activity.ActivityDay, @Model.Activity.Time</p>
+            <form method="post" class="d-flex justify-content-center">
+                <button type="submit" class="btn btn-success btn-lg shadow-lg rounded-pill px-5 py-3 fw-semibold hover-scale">
+                    Подтвердить
+                </button>
+            </form>
+        </div>
+    </div>
+}
+else
+{
+    <div class="alert alert-warning text-center" role="alert">
+        Информация о мероприятии не найдена.
+    </div>
+}
+
+<div class="d-flex justify-content-center mt-5">
+    <a href="/Account/HobbyTest" class="btn btn-primary btn-lg px-4 py-3 fw-semibold shadow-lg rounded-pill hover-scale" style="border-radius: 50px; font-weight: 600;">
+        Далее <i class="bi bi-arrow-right-circle ms-2"></i>
+    </a>
+</div>
+
+<!-- Дополнительные стили для анимации при наведении -->
+<style>
+    .hover-scale:hover {
+        transform: scale(1.05);
+        transition: transform 0.3s ease;
+    }
+</style>
+ *@
+
+
+
+
+
+
+
+
+
+
+@* @page "{activityId:int}"
+@model SeniorCenterWebApp.Pages.Account.ConfirmationModel
+@{
+    ViewData["Title"] = "Подтверждение записи";
+}
+
+<h2>Подтверждение записи на мероприятие</h2>
+
+@if (Model.Activity != null)
+{
+    <div class="card mt-4">
+        <div class="card-body">
+            <h4 class="card-title">@Model.Activity.Venue</h4>
+            <p><strong>Место проведения:</strong> @Model.Activity.Venue</p>
+            <p><strong>Дата и время:</strong> @Model.Activity.ActivityDay, @Model.Activity.Time</p>
+            <form method="post">
+                <button type="submit" class="btn btn-primary">Подтвердить</button>
+            </form>
+        </div>
+    </div>
+}
+else
+{
+    <p>Информация о мероприятии не найдена.</p>
+}
+
+<div class="text-center mb-5">
+    <a href="/Account/HobbyTest" class="btn btn-primary btn-lg shadow-lg px-4 py-3" style="border-radius: 50px; font-weight: 600;">
+        Далее <i class="bi bi-arrow-right-circle ms-2"></i>
+    </a>
+ *@
+
